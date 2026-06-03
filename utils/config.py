@@ -8,5 +8,5 @@ FAISS_PATH = "data/faiss_index/index.faiss"
 TEXT_STORE = "data/faiss_index/texts.pkl"
 
 # 🤖 LLM MODELS
-MODEL_FAST = "phi3:mini"
-MODEL_BALANCED = "mistral"
+MODEL_FAST = "qwen2.5:0.5b"
+MODEL_BALANCED = "qwen2.5:0.5b"
